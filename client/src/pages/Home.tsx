@@ -106,7 +106,7 @@ export default function Home() {
       <main>
         <section className="hero section-wrap" id="inicio">
           <div className="hero-copy">
-            <SectionEyebrow>Formação online · 55 horas · Certificado</SectionEyebrow>
+            <SectionEyebrow>Formação online · 125 horas · Certificado</SectionEyebrow>
             <h1>Ajude jovens a escolher um caminho <em>com mais consciência.</em></h1>
             <p className="hero-lede">Prepare-se para orientar adolescentes na primeira escolha profissional — da conversa inicial com a família à devolutiva, com uma base teórica e prática fundamentada na Gestalt-terapia.</p>
             <div className="hero-actions">
@@ -129,7 +129,7 @@ export default function Home() {
 
         <section className="facts-strip" aria-label="Resumo da formação">
           <div className="facts-inner">
-            <div className="fact"><span className="fact-number">55<span>h</span></span><span className="fact-label">de formação</span></div>
+            <div className="fact"><span className="fact-number">125<span>h</span></span><span className="fact-label">de formação</span></div>
             <div className="fact"><span className="fact-number">10</span><span className="fact-label">módulos práticos</span></div>
             <div className="fact"><span className="fact-number">10</span><span className="fact-label">encontros ao vivo</span></div>
             <div className="fact fact-intake"><span className="fact-number">Dez<span>/26</span></span><span className="fact-label">próxima turma</span></div>
@@ -183,7 +183,7 @@ export default function Home() {
         <section className="curriculum-section section-wrap" id="programa">
           <div className="curriculum-heading">
             <div><SectionEyebrow>Conteúdo programático</SectionEyebrow><h2>10 módulos para percorrer <em>todo o processo.</em></h2></div>
-            <div className="curriculum-total"><strong>55</strong><span>horas<br />no total</span></div>
+            <div className="curriculum-total"><strong>125</strong><span>horas<br />no total</span></div>
           </div>
           <p className="curriculum-lede">Cada módulo combina conteúdo e integração com a prática: ao final, você realiza uma atividade prática e um questionário.</p>
           <div className="module-list">
